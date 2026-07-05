@@ -3,9 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Web Development</title>
 </head>
 <body>
   <h1>Hola, esto es una practica</h1>
+  <hr>
+  <h2>Web Development</h2>
+  <hr>
+  <img src="images/images.jpg" alt="Web Development" width="300" height="200">
+  <p>Esto es un parrafo</p>
+  <hr>
+  <h2>Sumar dos números</h2>
+
+  <input type="number" id="num1" placeholder="Introduce el primer número">
+  <input type="number" id="num2" placeholder="Introduce el segundo número">
+  <button onclick="realizarSuma()">Calcular Suma</button>
+  <p id="resultadoSuma">Resultado: </p>
+  <hr>
+
+  <h2>Restar dos números</h2>
+
+  <input type="number" id="num3" placeholder="Introduce el primer número">
+  <input type="number" id="num4" placeholder="Introduce el segundo número">
+  <button onclick="realizarResta()">Calcular Resta</button>
+  <p id="resultadoResta">Resultado: </p>
+
+  <hr>
+
+  <h2>Multiplicar dos números</h2>
+
+  <input type="number" id="num5" placeholder="Introduce el primer número">
+  <input type="number" id="num6" placeholder="Introduce el segundo número">
+  <button onclick="realizarMultiplicacion()">Calcular Multiplicación</button>
+  <p id="resultadoMultiplicacion">Resultado: </p>
+
+  
+  <hr>
+  <h2>Lista de elementos</h2>
+  <ul>
+    <li>Elemento 1</li>
+    <li>Elemento 2</li>
+    <li>Elemento 3</li>
+  </ul>
+  <hr>
+  <h2>Tabla de multiplicar</h2>
+  <table border="1">
+    <tr>
+      <th>Número</th>
+      <th>Multiplicación</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>1 x 1 = 1</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>2 x 1 = 2</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>3 x 1 = 3</td>
+    </tr>
+  </table>
+  <hr>
+  <h2>Formulario de contacto</h2>
+  <form>
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required>
+    <br><br>
+    <label for="email">Correo electrónico:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="mensaje" required></textarea>
+    <br><br>
+    <input type="submit" value="Enviar">
+  </form>
+  <script src="script.js"></script>
 </body>
 </html>
